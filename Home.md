@@ -12,4 +12,4 @@ Examples
 4. ![bildschirmfoto vom 2015-12-07 22 37 54](https://cloud.githubusercontent.com/assets/15672743/11640543/5a54d460-9d33-11e5-8ce2-41bad7fc8207.png)
 
 Finally: your phpinfo() schould look like this:
-  
+![bildschirmfoto vom 2015-12-07 22 45 43](https://cloud.githubusercontent.com/assets/15672743/11640739/79b9cf58-9d34-11e5-9ffa-8c2365b1c5ae.png)
