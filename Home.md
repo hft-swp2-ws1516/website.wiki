@@ -7,3 +7,4 @@ PHP -> The [mogo.php & subscribtion.php] creates database and collection on Mong
 
 Examples
 1. ![](https://cloud.githubusercontent.com/assets/15672743/11640258/ee436102-9d31-11e5-8e05-f17a22429cb7.png)
+2. 
